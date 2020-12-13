@@ -1,4 +1,4 @@
-## Translation [[text|Response]]
+## Translation [[text|#Response]]
 ### *lang*
 > The code of the language that the text was translated from, e.g. `es`
 ### *original*
