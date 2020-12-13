@@ -1,0 +1,34 @@
+# Quickstart Guide
+
+The wrapper is pretty straight-forward and simple to use. Some methods will return objects, and some will return text. A way to tell which will return which is if the response only has 1 key. If so, the method will return a string. Otherwise it will return an object.
+Example code:
+```py
+import bruhapy
+choice = input("""
+Which bruhapy endpoint would you like to use?
+1. Autotranslate
+2. Cleverbot
+3. Joke
+> """)
+choices = ['1','2','3']
+if choice not in choices:
+  print("You made an invalid option!")
+elif choice == '1':
+  trt = input("Enter the text you'd like to translate: ")
+  tr = bruhapy.translate(trt) # Use the autotranslator to translate the given text
+  print(tr.tr)
+  print(f"Translated from {tr.lang}")
+elif choice == '2':
+  n = ['cancel','end','stop','exit']
+  while True:
+    cbt = input("> ")
+    if cbt in n:
+      print("Goodbye!")
+      break
+    else:
+      cb = bruhapy.cb(cbt) # Use the cleverbot endpoint to get a response
+      print(cb.res)
+elif choice == '3':
+  joke = bruhapy.joke() # Use the joke endpoint to get a random joke
+  print(f"Your taco image url: {joke}")
+```
