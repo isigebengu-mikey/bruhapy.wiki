@@ -1,5 +1,3 @@
-# Quickstart Guide
-
 The wrapper is pretty straight-forward and simple to use. Some methods will return objects, and some will return text. A way to tell which will return which is if the response only has 1 key. If so, the method will return a string. Otherwise it will return an object.
 Example code:
 ```py
